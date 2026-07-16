@@ -17,8 +17,12 @@ import importRoutes from './routes/import.routes';
 import settingsRoutes from './routes/settings.routes';
 import historyRoutes from './routes/history.routes';
 
-app.get('/health', (_req, res) => {
-  res.json({ status: 'ok' });
+app.get("/", (_req, res) => {
+  res.json({
+    success: true,
+    application: "GrowEasy AI Importer API",
+    status: "Running",
+  });
 });
 
 app.use('/api/import', importRoutes);
