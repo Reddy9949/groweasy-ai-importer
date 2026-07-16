@@ -1,0 +1,169 @@
+{
+  "success": true,
+  "provider": "Groq",
+  "model": "llama-3.3-70b-versatile",
+  "imported": 3,
+  "skipped": 0,
+  "total": 3,
+  "processingTime": 1.75,
+  "averageConfidence": 50,
+  "extractedRecords": [
+    {
+      "created_at": "2024-01-01 00:00:00",
+      "name": "Nikhil Joshi",
+      "email": "",
+      "country_code": "",
+      "mobile_without_country_code": "9472846392",
+      "company": "",
+      "city": "Kolkata",
+      "state": "",
+      "country": "",
+      "lead_owner": "",
+      "crm_status": "GOOD_LEAD_FOLLOW_UP",
+      "crm_note": "Site visit scheduled",
+      "data_source": "",
+      "possession_time": "",
+      "description": "",
+      "confidence": 50
+    },
+    {
+      "created_at": "2024-01-01 00:00:00",
+      "name": "Akash Kumar",
+      "email": "",
+      "country_code": "",
+      "mobile_without_country_code": "9856271875",
+      "company": "",
+      "city": "Hyderabad",
+      "state": "",
+      "country": "",
+      "lead_owner": "",
+      "crm_status": "GOOD_LEAD_FOLLOW_UP",
+      "crm_note": "Site visit scheduled",
+      "data_source": "",
+      "possession_time": "",
+      "description": "",
+      "confidence": 50
+    },
+    {
+      "created_at": "2024-01-01 00:00:00",
+      "name": "Rohit Nair",
+      "email": "",
+      "country_code": "",
+      "mobile_without_country_code": "9915594284",
+      "company": "",
+      "city": "Pune",
+      "state": "",
+      "country": "",
+      "lead_owner": "",
+      "crm_status": "GOOD_LEAD_FOLLOW_UP",
+      "crm_note": "Site visit scheduled",
+      "data_source": "",
+      "possession_time": "",
+      "description": "",
+      "confidence": 50
+    }
+  ],
+  "skippedRecords": [],
+  "received": {
+    "headers": 6,
+    "rows": 3
+  },
+  "mapping": [
+    {
+      "crmField": "created_at",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "name",
+      "sourceHeader": "Customer Name",
+      "confidence": 100
+    },
+    {
+      "crmField": "email",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "country_code",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "mobile_without_country_code",
+      "sourceHeader": "Mobile",
+      "confidence": 100
+    },
+    {
+      "crmField": "company",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "city",
+      "sourceHeader": "City",
+      "confidence": 100
+    },
+    {
+      "crmField": "state",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "country",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "lead_owner",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "crm_status",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "crm_note",
+      "sourceHeader": "Remarks",
+      "confidence": 100
+    },
+    {
+      "crmField": "data_source",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "possession_time",
+      "sourceHeader": null,
+      "confidence": 0
+    },
+    {
+      "crmField": "description",
+      "sourceHeader": null,
+      "confidence": 0
+    }
+  ],
+  "normalizedRows": [
+    {
+      "name": "Nikhil Joshi",
+      "mobile_without_country_code": "9472846392",
+      "city": "Kolkata",
+      "crm_note": "Site visit scheduled"
+    },
+    {
+      "name": "Akash Kumar",
+      "mobile_without_country_code": "9856271875",
+      "city": "Hyderabad",
+      "crm_note": "Site visit scheduled"
+    },
+    {
+      "name": "Rohit Nair",
+      "mobile_without_country_code": "9915594284",
+      "city": "Pune",
+      "crm_note": "Site visit scheduled"
+    }
+  ],
+  "nextStep": "Import completed successfully"
+}

@@ -13,8 +13,16 @@ app.use(compression());
 app.use(cors());
 app.use(express.json());
 
+import importRoutes from './routes/import.routes';
+import settingsRoutes from './routes/settings.routes';
+import historyRoutes from './routes/history.routes';
+
 app.get('/health', (_req, res) => {
   res.json({ status: 'ok' });
 });
+
+app.use('/api/import', importRoutes);
+app.use('/api', settingsRoutes);
+app.use('/api', historyRoutes);
 
 export default app;

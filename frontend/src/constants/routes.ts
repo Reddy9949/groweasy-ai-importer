@@ -1,5 +1,7 @@
 export const ROUTES = {
-  home: '/',
-  upload: '/upload',
+  dashboard: '/',
+  import: '/import',
+  history: '/history',
+  settings: '/settings',
   results: '/results',
 } as const;

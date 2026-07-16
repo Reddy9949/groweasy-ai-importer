@@ -1,0 +1,20 @@
+[
+  {
+    "filename": "crm_leads_data.csv",
+    "rowCount": 150,
+    "provider": "groq",
+    "mappingAccuracy": 100,
+    "status": "completed",
+    "id": "l86xbavu0",
+    "createdAt": "2026-07-16T01:16:58.907Z"
+  },
+  {
+    "filename": "real_estate_sample.csv",
+    "rowCount": 3,
+    "provider": "groq",
+    "mappingAccuracy": 50,
+    "status": "completed",
+    "id": "fgdwentmf",
+    "createdAt": "2026-07-16T01:31:32.722Z"
+  }
+]
