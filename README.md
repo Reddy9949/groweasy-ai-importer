@@ -368,23 +368,23 @@ NEXT_PUBLIC_API_URL=http://localhost:5000
 
 ## Dashboard
 
-> Add dashboard screenshot here
+![alt text](image.png)
 
 ## CSV Upload
 
-> Add upload page screenshot here
+![alt text](image-1.png)
 
 ## Results
 
-> Add results page screenshot here
+![alt text](image-2.png)
 
 ## History
 
-> Add history screenshot here
+![alt text](image-3.png)
 
 ## Settings
 
-> Add settings screenshot here
+![alt text](image-4.png)
 
 ---
 
