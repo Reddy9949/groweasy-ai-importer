@@ -309,7 +309,7 @@ DELETE /api/history
 ## Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/groweasy-ai-importer.git
+git clone https://github.com/reddy9949/groweasy-ai-importer.git
 
 cd groweasy-ai-importer
 ```
@@ -425,9 +425,9 @@ MIT License
 
 **Anil Kumar**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/reddy9949
 
-LinkedIn: https://linkedin.com/in/YOUR_PROFILE
+LinkedIn: https://www.linkedin.com/in/papasani-anil-kumar-28267815a/
 
 ---
 

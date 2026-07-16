@@ -10,6 +10,7 @@ import { Toaster } from 'sonner';
 const navItems = [
   { href: ROUTES.dashboard, label: 'Dashboard', icon: LayoutGrid },
   { href: ROUTES.import, label: 'Import CSV', icon: Upload },
+  { href: ROUTES.results, label: 'Results', icon: Sparkles },
   { href: ROUTES.history, label: 'History', icon: History },
   { href: ROUTES.settings, label: 'Settings', icon: Settings },
 ];
